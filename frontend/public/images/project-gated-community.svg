@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustrative modern gated community entrance">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#dcedff"/><stop offset="60%" stop-color="#f7fbf8"/><stop offset="100%" stop-color="#eaf4ec"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#dedfda"/><stop offset="100%" stop-color="#bfc4bf"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fbf8f1"/><stop offset="100%" stop-color="#e6dcc6"/></linearGradient>
+    <linearGradient id="gate" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#5a7a70"/><stop offset="100%" stop-color="#29443d"/></linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8fcb89"/><stop offset="100%" stop-color="#5ca268"/></linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#183a2f" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <path d="M0 430 C200 390 420 420 620 400 C820 380 1000 360 1200 390 L1200 560 L0 560 Z" fill="#cfe2d3"/>
+  <rect x="0" y="560" width="1200" height="240" fill="url(#grass)"/>
+  <!-- road -->
+  <path d="M470 560 L730 560 L930 800 L270 800 Z" fill="url(#road)"/>
+  <path d="M585 560 L615 560 L640 800 L560 800 Z" fill="#f3f5f1" opacity=".75"/>
+  <g fill="#f5e7a1"><path d="M596 600 L604 600 L607 650 L593 650 Z"/><path d="M594 690 L606 690 L610 750 L590 750 Z"/></g>
+  <!-- entrance walls -->
+  <g filter="url(#s)">
+    <rect x="170" y="360" width="300" height="170" rx="10" fill="url(#wall)" stroke="#d8cfb8"/>
+    <rect x="730" y="360" width="300" height="170" rx="10" fill="url(#wall)" stroke="#d8cfb8"/>
+    <!-- pillars -->
+    <rect x="430" y="330" width="80" height="220" rx="8" fill="#f8f5ee" stroke="#d8cfb8"/>
+    <rect x="690" y="330" width="80" height="220" rx="8" fill="#f8f5ee" stroke="#d8cfb8"/>
+    <rect x="425" y="320" width="90" height="20" rx="4" fill="#d6b45b"/>
+    <rect x="685" y="320" width="90" height="20" rx="4" fill="#d6b45b"/>
+    <!-- gate -->
+    <rect x="510" y="390" width="180" height="150" rx="8" fill="url(#gate)"/>
+    <g stroke="#d6b45b" stroke-width="3" fill="none">
+      <line x1="540" y1="400" x2="540" y2="540"/><line x1="570" y1="400" x2="570" y2="540"/>
+      <line x1="600" y1="400" x2="600" y2="540"/><line x1="630" y1="400" x2="630" y2="540"/><line x1="660" y1="400" x2="660" y2="540"/>
+      <path d="M510 430 Q600 390 690 430"/><path d="M510 470 Q600 430 690 470"/>
+    </g>
+    <!-- canopy -->
+    <path d="M400 360 L600 300 L800 360 Z" fill="#2f5248" stroke="#24433b" stroke-width="4"/>
+    <path d="M430 360 L600 315 L770 360 Z" fill="#3c655a"/>
+    <!-- decorative panels -->
+    <rect x="210" y="400" width="220" height="90" rx="8" fill="#0b5d45" opacity=".08" stroke="#b9cdbf"/>
+    <rect x="770" y="400" width="220" height="90" rx="8" fill="#0b5d45" opacity=".08" stroke="#b9cdbf"/>
+    <circle cx="320" cy="445" r="24" fill="none" stroke="#d6b45b" stroke-width="3"/>
+    <circle cx="880" cy="445" r="24" fill="none" stroke="#d6b45b" stroke-width="3"/>
+  </g>
+  <!-- landscaping -->
+  <g>
+    <ellipse cx="260" cy="560" rx="90" ry="30" fill="#6fb37a" opacity=".8"/>
+    <ellipse cx="940" cy="560" rx="90" ry="30" fill="#6fb37a" opacity=".8"/>
+    <g transform="translate(120 540)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(1020 540)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(360 610) scale(.8)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(780 610) scale(.8)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+  </g>
+  <!-- lights -->
+  <g fill="#f6e8a8" opacity=".9"><circle cx="470" cy="345" r="6"/><circle cx="730" cy="345" r="6"/></g>
+</svg>

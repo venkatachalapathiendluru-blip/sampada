@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustrative green residential development">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d7ecfb"/><stop offset="60%" stop-color="#f6fbf7"/><stop offset="100%" stop-color="#e9f4ec"/></linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#b9d8bf"/><stop offset="100%" stop-color="#9bc3a4"/></linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8dcc88"/><stop offset="100%" stop-color="#5ca469"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9edceb"/><stop offset="100%" stop-color="#6bbfd6"/></linearGradient>
+    <linearGradient id="house" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#e8efe9"/></linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#56766d"/><stop offset="100%" stop-color="#2f4f49"/></linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#183a2f" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <ellipse cx="980" cy="170" rx="220" ry="120" fill="#fff2b8" opacity=".5"/>
+  <path d="M0 420 C180 360 360 390 560 360 C760 330 940 340 1200 320 L1200 560 L0 560 Z" fill="url(#hill)" opacity=".9"/>
+  <rect x="0" y="520" width="1200" height="280" fill="url(#grass)"/>
+  <path d="M0 610 C220 590 420 640 700 620 C920 604 1060 580 1200 600 L1200 800 L0 800 Z" fill="#4f985f" opacity=".45"/>
+  <!-- lake -->
+  <path d="M720 620 C800 590 920 595 980 640 C1035 680 1000 730 920 745 C820 762 700 745 660 700 C630 665 655 645 720 620 Z" fill="url(#water)" stroke="#b8e7f0" stroke-width="4"/>
+  <path d="M740 655 C810 635 900 640 940 670 C965 690 945 715 890 722 C820 732 740 715 720 685 C710 670 720 662 740 655 Z" fill="#c9eff7" opacity=".8"/>
+  <!-- winding path -->
+  <path d="M120 800 C220 720 320 700 430 660 C540 620 620 620 720 580 C820 540 900 540 980 520" fill="none" stroke="#e6dcc6" stroke-width="28" stroke-linecap="round"/>
+  <path d="M120 800 C220 720 320 700 430 660 C540 620 620 620 720 580 C820 540 900 540 980 520" fill="none" stroke="#f3ecdc" stroke-width="18" stroke-linecap="round"/>
+  <!-- houses cluster -->
+  <g filter="url(#s)">
+    <g transform="translate(220 430)">
+      <path d="M0 70 L70 20 L140 70 L140 140 L0 140 Z" fill="url(#house)" stroke="#d7e5da"/>
+      <path d="M-8 74 L70 12 L148 74" fill="none" stroke="url(#roof)" stroke-width="12" stroke-linecap="round"/>
+      <rect x="58" y="92" width="24" height="48" rx="4" fill="#8fb7a2"/>
+      <rect x="16" y="88" width="24" height="20" rx="3" fill="#cfe7f5"/><rect x="100" y="88" width="24" height="20" rx="3" fill="#cfe7f5"/>
+    </g>
+    <g transform="translate(390 455) scale(.9)">
+      <path d="M0 70 L70 20 L140 70 L140 140 L0 140 Z" fill="url(#house)" stroke="#d7e5da"/>
+      <path d="M-8 74 L70 12 L148 74" fill="none" stroke="url(#roof)" stroke-width="12" stroke-linecap="round"/>
+      <rect x="58" y="92" width="24" height="48" rx="4" fill="#8fb7a2"/>
+      <rect x="16" y="88" width="24" height="20" rx="3" fill="#cfe7f5"/><rect x="100" y="88" width="24" height="20" rx="3" fill="#cfe7f5"/>
+    </g>
+    <g transform="translate(560 400) scale(.85)">
+      <path d="M0 70 L70 20 L140 70 L140 140 L0 140 Z" fill="url(#house)" stroke="#d7e5da"/>
+      <path d="M-8 74 L70 12 L148 74" fill="none" stroke="url(#roof)" stroke-width="12" stroke-linecap="round"/>
+      <rect x="58" y="92" width="24" height="48" rx="4" fill="#8fb7a2"/>
+      <rect x="16" y="88" width="24" height="20" rx="3" fill="#cfe7f5"/><rect x="100" y="88" width="24" height="20" rx="3" fill="#cfe7f5"/>
+    </g>
+  </g>
+  <!-- trees -->
+  <g>
+    <g transform="translate(60 560) scale(1.2)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(150 500)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(700 470) scale(.95)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(1040 560) scale(1.15)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(860 500) scale(.8)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(500 640) scale(1.1)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+  </g>
+  <!-- flower shrubs -->
+  <g>
+    <ellipse cx="340" cy="610" rx="34" ry="16" fill="#6ab874"/><circle cx="330" cy="602" r="4" fill="#f2c9d4"/><circle cx="348" cy="600" r="4" fill="#f2c9d4"/><circle cx="340" cy="608" r="4" fill="#f6df9a"/>
+    <ellipse cx="820" cy="575" rx="34" ry="16" fill="#6ab874"/><circle cx="810" cy="567" r="4" fill="#f2c9d4"/><circle cx="828" cy="565" r="4" fill="#f2c9d4"/><circle cx="820" cy="573" r="4" fill="#f6df9a"/>
+  </g>
+</svg>

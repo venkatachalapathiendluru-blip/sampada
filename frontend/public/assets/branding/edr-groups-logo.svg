@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" role="img" aria-labelledby="title desc">
+  <title id="title">EDR GROUPS PVT LTD</title>
+  <desc id="desc">EDR GROUPS PVT LTD wordmark</desc>
+  <g fill="none" stroke="#C9A96A" stroke-width="4">
+    <path d="M24 85 62 22l38 63-38 63z"/>
+    <path d="M42 85h40M62 52v66"/>
+  </g>
+  <text x="126" y="93" fill="#0B4A39" font-family="Georgia,serif" font-size="74" font-weight="600" letter-spacing="6">EDR</text>
+  <text x="326" y="91" fill="#7B6540" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="5">GROUPS</text>
+  <path d="M128 116h448" stroke="#C9A96A" stroke-width="2"/>
+  <text x="130" y="145" fill="#0B4A39" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="7">PVT LTD</text>
+</svg>

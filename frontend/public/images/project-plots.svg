@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustrative landscaped residential plots">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d9efff"/><stop offset="60%" stop-color="#f5fbf6"/><stop offset="100%" stop-color="#e8f3ea"/></linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#95d08d"/><stop offset="100%" stop-color="#5ea86a"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7ec07f"/><stop offset="100%" stop-color="#4f965d"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e2e4df"/><stop offset="100%" stop-color="#c3c8c4"/></linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#183a2f" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <path d="M0 360 C200 320 360 350 560 340 C760 330 960 300 1200 330 L1200 520 L0 520 Z" fill="#c9decf"/>
+  <rect x="0" y="500" width="1200" height="300" fill="url(#g1)"/>
+  <path d="M0 560 C250 540 500 590 750 580 C950 572 1080 540 1200 555 L1200 800 L0 800 Z" fill="url(#g2)" opacity=".6"/>
+  <!-- road -->
+  <path d="M520 500 L680 500 L980 800 L220 800 Z" fill="url(#road)"/>
+  <path d="M585 500 L615 500 L660 800 L540 800 Z" fill="#f2f5f1" opacity=".75"/>
+  <g fill="#f5e7a1"><path d="M596 540 L604 540 L607 585 L593 585 Z"/><path d="M594 620 L606 620 L611 680 L589 680 Z"/><path d="M591 720 L609 720 L617 790 L583 790 Z"/></g>
+  <!-- plot boundaries left -->
+  <g filter="url(#s)">
+    <path d="M120 520 L520 470 L560 520 L170 590 Z" fill="#eef7ee" stroke="#a9c9ad" stroke-width="3"/>
+    <path d="M180 585 L540 525 L575 565 L215 645 Z" fill="#e7f2e6" stroke="#b9d6be" stroke-width="2"/>
+    <g stroke="#f2c96a" stroke-width="4" fill="none"><path d="M140 585 L170 520 L195 585"/><path d="M240 570 L270 505 L295 570"/><path d="M340 555 L370 490 L395 555"/></g>
+    <g fill="#7a5a3a"><rect x="168" y="520" width="4" height="70"/><rect x="268" y="505" width="4" height="70"/><rect x="368" y="490" width="4" height="70"/></g>
+  </g>
+  <!-- plot boundaries right -->
+  <g filter="url(#s)">
+    <path d="M680 520 L1080 470 L1030 590 L640 565 Z" fill="#eef7ee" stroke="#a9c9ad" stroke-width="3"/>
+    <path d="M660 575 L1010 600 L970 650 L625 620 Z" fill="#e7f2e6" stroke="#b9d6be" stroke-width="2"/>
+    <g stroke="#f2c96a" stroke-width="4" fill="none"><path d="M1015 590 L985 525 L960 585"/><path d="M915 575 L885 510 L860 570"/><path d="M815 560 L785 495 L760 555"/></g>
+    <g fill="#7a5a3a"><rect x="983" y="525" width="4" height="70"/><rect x="883" y="510" width="4" height="70"/><rect x="783" y="495" width="4" height="70"/></g>
+  </g>
+  <!-- small sign boards (generic) -->
+  <g>
+    <g transform="translate(430 430)"><rect x="0" y="0" width="90" height="45" rx="6" fill="#0b5d45"/><rect x="6" y="6" width="78" height="33" rx="4" fill="none" stroke="#d6b45b"/><rect x="42" y="45" width="6" height="45" fill="#7a5a3a"/></g>
+    <g transform="translate(700 430)"><rect x="0" y="0" width="90" height="45" rx="6" fill="#0b5d45"/><rect x="6" y="6" width="78" height="33" rx="4" fill="none" stroke="#d6b45b"/><rect x="42" y="45" width="6" height="45" fill="#7a5a3a"/></g>
+  </g>
+  <!-- trees -->
+  <g>
+    <g transform="translate(60 560)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(260 650) scale(1.2)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(1060 560)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+    <g transform="translate(900 660) scale(1.2)"><rect x="22" y="40" width="10" height="35" rx="3" fill="#7a5a3a"/><circle cx="27" cy="28" r="22" fill="#4f9a63"/><circle cx="12" cy="38" r="16" fill="#6ab27a"/><circle cx="42" cy="38" r="16" fill="#3f8f5b"/></g>
+  </g>
+</svg>
